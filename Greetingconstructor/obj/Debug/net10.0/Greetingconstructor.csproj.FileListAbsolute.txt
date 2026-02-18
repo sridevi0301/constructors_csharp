@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\bin\Debug\net10.0\Greetingconstructor.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\bin\Debug\net10.0\Greetingconstructor.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\bin\Debug\net10.0\Greetingconstructor.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\bin\Debug\net10.0\Greetingconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\bin\Debug\net10.0\Greetingconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\refint\Greetingconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\Greetingconstructor.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Greetingconstructor\obj\Debug\net10.0\ref\Greetingconstructor.dll

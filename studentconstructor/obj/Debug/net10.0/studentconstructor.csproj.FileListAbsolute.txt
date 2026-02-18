@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\bin\Debug\net10.0\studentconstructor.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\bin\Debug\net10.0\studentconstructor.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\bin\Debug\net10.0\studentconstructor.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\bin\Debug\net10.0\studentconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\bin\Debug\net10.0\studentconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\refint\studentconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\studentconstructor.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\studentconstructor\obj\Debug\net10.0\ref\studentconstructor.dll

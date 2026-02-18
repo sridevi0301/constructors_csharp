@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\bin\Debug\net10.0\constructor.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\bin\Debug\net10.0\constructor.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\bin\Debug\net10.0\constructor.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\bin\Debug\net10.0\constructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\bin\Debug\net10.0\constructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\refint\constructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\constructor.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\constructor\obj\Debug\net10.0\ref\constructor.dll

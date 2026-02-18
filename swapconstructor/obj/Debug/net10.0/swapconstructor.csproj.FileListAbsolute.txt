@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\bin\Debug\net10.0\swapconstructor.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\bin\Debug\net10.0\swapconstructor.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\bin\Debug\net10.0\swapconstructor.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\bin\Debug\net10.0\swapconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\bin\Debug\net10.0\swapconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\refint\swapconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\swapconstructor.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\swapconstructor\obj\Debug\net10.0\ref\swapconstructor.dll

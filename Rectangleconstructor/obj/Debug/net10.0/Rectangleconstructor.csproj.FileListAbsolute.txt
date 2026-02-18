@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\bin\Debug\net10.0\Rectangleconstructor.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\bin\Debug\net10.0\Rectangleconstructor.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\bin\Debug\net10.0\Rectangleconstructor.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\bin\Debug\net10.0\Rectangleconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\bin\Debug\net10.0\Rectangleconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\refint\Rectangleconstructor.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\Rectangleconstructor.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\Rectangleconstructor\obj\Debug\net10.0\ref\Rectangleconstructor.dll

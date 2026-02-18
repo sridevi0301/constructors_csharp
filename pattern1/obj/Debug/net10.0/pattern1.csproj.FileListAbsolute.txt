@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\bin\Debug\net10.0\pattern1.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\bin\Debug\net10.0\pattern1.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\bin\Debug\net10.0\pattern1.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\bin\Debug\net10.0\pattern1.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\bin\Debug\net10.0\pattern1.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\refint\pattern1.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\pattern1.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\18-02-26\pattern1\obj\Debug\net10.0\ref\pattern1.dll

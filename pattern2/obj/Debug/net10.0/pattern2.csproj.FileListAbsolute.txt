@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\bin\Debug\net10.0\pattern2.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\bin\Debug\net10.0\pattern2.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\bin\Debug\net10.0\pattern2.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\bin\Debug\net10.0\pattern2.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\bin\Debug\net10.0\pattern2.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\refint\pattern2.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\pattern2.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\pattern2\obj\Debug\net10.0\ref\pattern2.dll
